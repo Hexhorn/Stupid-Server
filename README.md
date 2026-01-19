@@ -1,0 +1,2 @@
+# Stupid-Server
+Hell nah
